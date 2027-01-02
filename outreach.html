@@ -1,0 +1,394 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+  <title>Outreach — Arian Moghni</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/academicons-1.9.1/css/academicons.css"/>
+  <link rel="icon" href="images/Aurora_Lick_copy2.png" />
+  <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+  <style>  
+    :root {
+      --ac: #dc5700;
+      --ac-bg: rgba(220, 87, 0, 0.15);
+      --ac-border: rgba(220, 87, 0, 1);
+    }
+
+    /* ── Earth opening section ──────────────────────────────── */
+    .earth-section {
+      position: relative;
+      margin-bottom: 3em;
+    }
+    .earth-img-wrap {
+      position: relative;
+      width: 70%;
+      margin: 0 auto;
+    }
+    .earth-img-wrap img {
+      width: 100%;
+      height: auto;
+      display: block;
+      filter: brightness(0.72);
+    }
+    .earth-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, transparent 30%, rgba(0,0,0,0.55) 100%);
+    }
+    .earth-credit {
+      position: absolute;
+      bottom: 0.7em;
+      right: 1em;
+      font-size: 0.65em;
+      opacity: 0.55;
+      color: #fff;
+      letter-spacing: 0.04em;
+    }
+    .earth-prose {
+      max-width: 780px;
+      margin: 2em auto 0;
+      font-size: 1.05em;
+      line-height: 1.85;
+      color: inherit;
+    }
+    .earth-prose p {
+      margin-bottom: 1.1em;
+    }
+    .earth-prose .drop-cap::first-letter {
+      float: left;
+      font-size: 3.8em;
+      line-height: 0.78;
+      margin: 0.05em 0.1em 0 0;
+      color: var(--ac-border);
+      font-weight: 700;
+    }
+    .earth-signature {
+      font-size: 0.72em;
+      opacity: 0.5;
+      margin-top: 0.4em;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    /* ── Section divider ────────────────────────────────────── */
+    hr.accent {
+      border: none;
+      border-top: 2px solid var(--ac-border);
+      margin: 2.5em 0 1.5em;
+    }
+
+    /* ── Section label ──────────────────────────────────────── */
+    .section-label {
+      font-size: 0.65em;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      opacity: 0.5;
+      margin-bottom: 0.3em;
+      display: block;
+    }
+
+    /* ── Impact strip ───────────────────────────────────────── */
+    .impact-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0;
+      border: 1px solid var(--ac-border);
+      border-radius: 4px;
+      overflow: hidden;
+      margin: 1.5em 0 2em;
+    }
+    .impact-cell {
+      flex: 1 1 160px;
+      padding: 1.2em 1.4em;
+      border-right: 1px solid rgba(220,87,0,0.3);
+      background: var(--ac-bg);
+    }
+    .impact-cell:last-child { border-right: none; }
+    .impact-num {
+      font-size: 2em;
+      font-weight: 700;
+      display: block;
+      line-height: 1;
+      color: var(--ac-border);
+    }
+    .impact-label {
+      font-size: 0.72em;
+      opacity: 0.65;
+      margin-top: 0.3em;
+      line-height: 1.4;
+      display: block;
+    }
+
+    /* ── Outreach body layout (text wraps figure) ───────────── */
+    .outreach-body {
+      margin: 1.2em 0 2em;
+      overflow: hidden;
+    }
+    .outreach-body p { margin-top: 0; }
+
+    .fig-right {
+      float: right;
+      width: 360px;
+      margin: 0 0 1.2em 2em;
+    }
+    .fig-left {
+      float: left;
+      width: 360px;
+      margin: 0 2em 1.2em 0;
+    }
+    .fig-right img, .fig-left img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .img-caption {
+      font-size: 0.72em;
+      opacity: 0.65;
+      margin-top: 0.4em;
+      line-height: 1.5;
+    }
+
+    .fig-pair {
+      display: flex;
+      gap: 1.2em;
+      margin: 1.5em 0;
+      justify-content: center;
+    }
+    .fig-pair .fig-item {
+      flex: 1 1 0;
+      max-width: 480px;
+    }
+    .fig-pair .fig-item img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .fig-center {
+      text-align: center;
+      margin: 1.5em 0;
+    }
+    .fig-center img {
+      max-width: 680px;
+      width: 100%;
+      height: auto;
+      display: inline-block;
+    }
+    .fig-center .img-caption {
+      max-width: 680px;
+      margin: 0.4em auto 0;
+      text-align: left;
+    }
+
+    /* ── Pull quote ─────────────────────────────────────────── */
+    .pull-quote {
+      clear: both;
+      border-left: 3px solid var(--ac-border);
+      padding: 0.9em 1.4em;
+      margin: 1.5em 0;
+      background: var(--ac-bg);
+      border-radius: 0 4px 4px 0;
+      font-style: italic;
+      font-size: 1.02em;
+      line-height: 1.7;
+    }
+    .pull-quote cite {
+      display: block;
+      font-style: normal;
+      font-size: 0.72em;
+      opacity: 0.55;
+      margin-top: 0.5em;
+      letter-spacing: 0.04em;
+    }
+
+    /* ── Activity cards ─────────────────────────────────────── */
+    .activity-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1em;
+      margin: 1em 0 2em;
+    }
+    .activity-card {
+      flex: 1 1 200px;
+      border: 1px solid rgba(144,144,144,0.2);
+      border-top: 3px solid var(--ac-border);
+      border-radius: 4px;
+      padding: 1em 1.2em;
+      background: var(--ac-bg);
+    }
+    .activity-card .act-title {
+      font-weight: 700;
+      font-size: 0.9em;
+      margin-bottom: 0.4em;
+      display: block;
+    }
+    .activity-card .act-detail {
+      font-size: 0.78em;
+      opacity: 0.68;
+      line-height: 1.5;
+    }
+
+    /* ── Griffith Observer spread ───────────────────────────── */
+    .griffith-wrap {
+      display: flex;
+      gap: 2em;
+      align-items: flex-start;
+      margin: 1.2em 0;
+      overflow: hidden;
+    }
+    .griffith-cover {
+      flex: 0 0 320px;
+      width: 320px;
+    }
+    .griffith-cover img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .griffith-text {
+      flex: 1 1 0;
+      min-width: 0;
+    }
+    .griffith-text p { margin-top: 0; }
+
+    @media (max-width: 700px) {
+      .fig-right, .fig-left { float: none; width: 100%; margin: 1em 0; }
+      .fig-pair { flex-direction: column; }
+      .griffith-wrap { flex-direction: column; }
+      .griffith-cover { width: 100%; flex: none; }
+      .earth-img-wrap { width: 100%; }
+    }
+  </style>
+</head>
+
+<body class="is-preload">
+<div id="wrapper">
+
+  <header id="header">
+    <div class="inner">
+      <a href="index.html" class="logo fix">
+        <span class="symbol"><img src="images/Aurora_Lick_copy.jpg" alt=""/></span>
+        <span class="title">Arian Moghni</span>
+      </a>
+      <nav>
+        | <a href="index.html" class="logo"><span class="title">Home</span></a> |
+        <a href="research.html" class="logo"><span class="title">Research</span></a> |
+        <a href="outreach.html" class="logo"><span class="title">Outreach</span></a> |
+        <a href="about.html" class="logo"><span class="title">About</span></a> |
+        <a href="cv.html" class="logo"><span class="title">CV</span></a> |
+      </nav>
+    </div>
+  </header>
+
+  <nav id="menu">
+    <h2>Menu</h2>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="outreach.html">Outreach</a></li>
+      <li><a href="about.html">About me</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div id="main">
+    <div class="inner">
+
+      <h1>Outreach</h1>
+
+      <div class="earth-section">
+        <div class="earth-img-wrap">
+          <img src="images/earth_img.jpg" alt="Earth from the Artemis II mission">
+          <span class="earth-credit">NASA / Reid Wiseman / Artemis II</span>
+        </div>
+      </div>
+
+      <h3>Why I Do This</h3>
+      <div class="outreach-body">
+        <div class="fig-right"><img src="images/far_away3.png" alt="Arian Moghni"></div>
+        <p>So much of what we are able to dream about and ultimately become is shaped by the conditions of our birth: which side of a border were we born on? What language do we speak? What race and gender are we born into? How much money do our parents make? 
+          These often determine whose voices are excluded and limited in science. 
+        </p>
+
+        <p>  
+          Going beyond the arguments of equity, if we are to make progress on challenging and long-lasting problems, we need new insights, and we cannot afford to lose people. 
+          To tackle some of these systemic barriers, I have tried to do anything I could to help, whether that is using my background to write in Farsi about astronomy to help break language barriers, or using my experiences to voluntarily mentor and tutor students, especially those from underprivileged backgrounds.                    
+        </p>
+      </div>
+
+      <hr class="accent" />
+      <h3>Astronomy in Farsi</h3>
+      <div class="outreach-body">
+        <div class="fig-left">
+          <img src="images/sun_img.jpg" alt="The Sun">
+          <p class="img-caption">From one of my posts on stellar vs interstellar origin of absorption features. Photo: Arturo Buenrostro, AAPOD2</p>
+        </div>
+        <p>I run the <a href="https://www.instagram.com/nasa_farsi_ir/" target="_blank">@nasa_farsi_ir</a> account on Instagram. There, I write about new research and the basics of physics and astronomy in Farsi.</p>
+        <p>I also wrote “The Spectrum: Key to the Cosmos” for the <em>Griffith Observer</em> (February 2026). The article, which was written for the general public, explained how scientists extract so much information about the universe just by studying light. It won 4th Prize in the Griffith Observer Science Writing Contest.</p>
+      </div>
+
+      <hr class="accent" />
+      <h3>Mentoring and Community</h3>
+      <p>As the president of the Society of Physics Students (SPS) at the University of California, Santa Cruz (UCSC), I lead our club's efforts in organizing weekly events for the physics and astronomy community at UCSC. Some of our events included a physics research showcase, graduate school workshops, and stargazing nights.
+      </p>
+       </p>
+      <div class="fig-center">
+        <img src="images/SPS_26.jpg" alt="Members of the UC Santa Cruz Society of Physics Students">
+        <p class="img-caption">UC Santa Cruz Society of Physics Students.</p>
+      </div>
+      <p>
+
+      <p>
+      I also lead the UC Santa Cruz Physics Mentoring Program and tutor middle and high school students from underserved communities as a volunteer. </p>
+
+      <div class="fig-pair">
+        <div class="fig-item">
+          <img src="images/science_alive2.jpg" alt="Physics outreach with students">
+          <p class="img-caption">Physics outreach with middle school students.</p>
+        </div>
+        <div class="fig-item">
+          <img src="images/mentoring_meet.jpg" alt="Mentoring social event.">
+          <p class="img-caption">Physics mentoring social event.</p>
+        </div>
+      </div>
+
+      
+    </div>
+  </div>
+  <footer id="footer">
+    <div class="inner">
+      <ul class="icons">
+        <li>
+          <a href="mailto:amoghni@ucsc.edu" class="icon">
+            <i class="fas fa-envelope fa-3x"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://scixplorer.org/search?q=author%3A%28%22moghni%2C+arian%22%29&sort=date+desc%2C+bibcode+desc&fromADS=True&ads_compat=1&p=1&d=general" class="icon">
+            <i class="ai ai-ads ai-3x"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://scholar.google.com/citations?user=5q95jRYAAAAJ&amp;hl=en" class="icon">
+            <i class="ai ai-google-scholar ai-3x"></i>
+          </a>
+        </li>
+      </ul>
+      <ul class="copyright">
+        <li>&copy; Arian Moghni, May 2026. All rights reserved.</li>
+        <li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</div>
+
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
